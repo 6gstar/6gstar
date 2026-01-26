@@ -2,6 +2,8 @@ Psychoanalyst by formation and practice. Learning CS from scratch. These aremost
 
 Currently studying: _SICP_, Rózsa Péter's _Recursive Functions in Computer Theory_, Roberto Ierusalimschy's _Programming in Lua_
 
+Personal site: [https://flor-do-fim.neocities.org/](https://flor-do-fim.neocities.org/)
+
 <p align="center">
 呪われたこの地をやがて太陽よりも眩しい光が闇を引き裂き闇を従えて内なる声が結ばれる
 </p>

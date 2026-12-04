@@ -1,4 +1,4 @@
-<p align="center">https://flor-do-fim.neocities.org/
+<p align="center">https://flor-do-fim.garden/
 </p>
 <p align="center">
 呪われたこの地をやがて太陽よりも眩しい光が闇を引き裂き闇を従えて内なる声が結ばれる
